@@ -5,10 +5,5 @@
 <h3 align="left">Connect with me:</h3>
 
 <p align="left">
-
-
-<h3 align="left">Connect with me:</h3>
-
-<p align="left">
 <a href="https://www.linkedin.com/in/mehdi8habibi/" target="_blank" rel="noopener noreferrer"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>&nbsp;&nbsp;<a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=thehabibi.mm@gmail.com" target="_blank" rel="noopener noreferrer" title="Email me via Gmail"><img src="https://cdn.simpleicons.org/gmail/EA4335" alt="Gmail" height="30" width="40" /></a>
 </p>

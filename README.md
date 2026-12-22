@@ -3,12 +3,28 @@
 - 🌱Passionate about cognitive and computational neuroscience
 
 <h3 align="left">Connect with me:</h3>
+
 <p align="left">
-  <a href="https://www.linkedin.com/in/mehdi8habibi/" target="_blank" rel="noopener noreferrer">
+
+  <!-- LinkedIn -->
+  <a href="https://www.linkedin.com/in/mehdi8habibi/"
+     target="_blank"
+     rel="noopener noreferrer">
     <img align="center"
          src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"
-         alt="Mehdi Habibi"
+         alt="LinkedIn"
          height="30"
          width="40" />
   </a>
+
+  <!-- Gmail -->
+  <a href="mailto:thehabibi.mm@gmail.com"
+     title="Email: thehabibi.mm@gmail.com">
+    <img align="center"
+         src="https://cdn.simpleicons.org/gmail/EA4335"
+         alt="Gmail"
+         height="30"
+         width="40" />
+  </a>
+
 </p>
